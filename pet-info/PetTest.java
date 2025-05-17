@@ -1,0 +1,6 @@
+public class PetTest {
+    public static void main(String[] args) {
+        Pet myPet = new Pet("Bella", 5.0, 3);
+        myPet.displayInfo();
+    }
+}
