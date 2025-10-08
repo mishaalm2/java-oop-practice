@@ -6,6 +6,7 @@ public class Rectangle {
         setWidth(width);
         setLength(length);
     }
+
     public Rectangle() {
         this(0, 0);
     }
