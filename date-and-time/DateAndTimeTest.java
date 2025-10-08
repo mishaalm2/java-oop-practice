@@ -3,33 +3,32 @@ import java.util.Scanner;
 public class DateAndTimeTest {
 
     public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
-        DateAndTime dateTime;
+        Scanner scan = new Scanner(System.in);
 
-        System.out.println("Enter the date and time");
-
+        System.out.println("Enter the data and time:");
         System.out.print("Month: ");
-        int month = input.nextInt();
+        int month = scan.nextInt();
 
         System.out.print("Day: ");
-        int day = input.nextInt();
+        int day = scan.nextInt();
 
         System.out.print("Year: ");
-        int year = input.nextInt();
+        int year = scan.nextInt();
 
-        System.out.print("Hours: ");
-        int hour = input.nextInt();
+        System.out.println("Enter time:");
+
+        System.out.print("Hour: ");
+        int hour = scan.nextInt();
 
         System.out.print("Minutes: ");
-        int minute = input.nextInt();
+        int minute = scan.nextInt();
 
         System.out.print("Seconds: ");
-        int second = input.nextInt();
+        int second = scan.nextInt();
 
-        dateTime = new DateAndTime(month, day, year, hour, minute, second);
-
-        System.out.println("\nUniversal date and time: " + dateTime.toUniversalString());
-
+        var dt = new DateAndTime(month, day, year, hour, minute, second);
+        System.out.println(dt.toUniversalString());
 
     }
+
 }
