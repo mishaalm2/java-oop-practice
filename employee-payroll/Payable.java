@@ -1,4 +1,4 @@
-public interface Payable { 
-	int projectBonus(int Bonus);
-	void display();
+public interface Payable {
+    int projectBonus(int bonus);
+    void display();
 }
