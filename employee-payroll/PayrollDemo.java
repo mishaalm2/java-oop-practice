@@ -1,7 +1,10 @@
 public class PayrollDemo {
     public static void main(String[] args) {
-        Manager m = new Manager("Mishaal", 5000, 101, "CS");
+
+        Employee e = new Employee("Ali", 3000);
+        System.out.println("The Employee's Salary: " + e.calculateSalary());
+
+        Manager m = new Manager("DALIA", 5000, 123, "HR");
         m.display();
-        System.out.println(m.projectBonus(1000));
     }
 }
