@@ -1,6 +1,7 @@
 public class Employee {
     private String name;
     private int salary;
+
     public Employee(String theName, int theSalary) {
         name = theName;
         salary = theSalary;
@@ -18,6 +19,6 @@ public class Employee {
         return salary;
     }
     public int calculateSalary() {
-        return salary;
+        return salary * 12;
     }
 }
