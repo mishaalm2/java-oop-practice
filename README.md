@@ -208,6 +208,15 @@ Study progress and GPA.
 | [`StudentProgress.java`](student-progress/StudentProgress.java) | Stores major, progress and GPA |
 | [`StudentProgressDemo.java`](student-progress/StudentProgressDemo.java) | Prints two students |
 
+## car-engine
+
+Car that starts, stops, drives and brakes.
+
+| File | What it does |
+|---|---|
+| [`Car.java`](car-engine/Car.java) | Car with start, stop, drive and brake methods |
+| [`CarEngineDemo.java`](car-engine/CarEngineDemo.java) | Drives two cars and shows if the engine is running |
+
 ## How to run
 
 Open a folder in the terminal, then:
