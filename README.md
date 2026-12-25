@@ -217,6 +217,15 @@ Car that starts, stops, drives and brakes.
 | [`Car.java`](car-engine/Car.java) | Car with start, stop, drive and brake methods |
 | [`CarEngineDemo.java`](car-engine/CarEngineDemo.java) | Drives two cars and shows if the engine is running |
 
+## student-enrollment
+
+Student objects with GPA and enrollment.
+
+| File | What it does |
+|---|---|
+| [`Student.java`](student-enrollment/Student.java) | Student with age, GPA and enrollment status |
+| [`StudentEnrollmentDemo.java`](student-enrollment/StudentEnrollmentDemo.java) | Creates two students and prints their details |
+
 ## How to run
 
 Open a folder in the terminal, then:
